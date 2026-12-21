@@ -29,7 +29,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Virtual description of everything I think I know"
   location         : "Pittsburgh, PA"
-  employer         : "University of Pittsburgh"
+  employer         : #"University of Pittsburgh"
   uri              : # URL
   email            : "hauwa.adedo@outlook.com" 
 
