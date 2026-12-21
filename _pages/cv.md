@@ -9,6 +9,11 @@ redirect_from:
 
 {% include base_path %}
 
+[Download PDF version of my CV](/files/cv.pdf){: .btn .btn--info}
+
+<iframe src="/files/cv.pdf" width="100%" height="600px"></iframe>
+
+
 Education
 ======
 * **Ph.D. in Materials Science and Engineering**, University of Pittsburgh, 2025 -- Present (2030 expected)
