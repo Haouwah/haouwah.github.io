@@ -58,14 +58,17 @@ Skills
 * **Languages:** Fluent in English; conversational proficiency in major Nigerian dialects.
 * **Miscellaneous:** Academic research, teaching, training, consultation, LaTeX typesetting and publishing.
 
+
 Publications
 ======
-{% if site.author.googlescholar %}
-  <p>You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</p>
-{% endif %}
+You can also find my articles on [my Google Scholar profile](https://scholar.google.com/citations?user=HgU5CyIAAAAJ&hl=en).
+
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
+
+
+  
 
 Talks & Conference Presentations
 ======
