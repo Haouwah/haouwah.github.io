@@ -11,17 +11,11 @@ redirect_from:
 
 [Download PDF version of my CV](/files/cv.pdf){: .btn .btn--info}
 
-<iframe src="/files/cv.pdf" width="100%" height="600px"></iframe>
+## Education
+* **Ph.D. in Materials Science & Engineering**, Univ. of Pittsburgh (2025–Present)
+* **M.Sc. in Physics**, Miami Univ. (2023–2025)
+* **B.Sc. (Honors) in Physics & Education**, Usmanu Danfodiyo Univ. (2013–2017)
 
-
-Education
-======
-* **Ph.D. in Materials Science and Engineering**, University of Pittsburgh, 2025 -- Present (2030 expected)
-  * Thesis title: *Physics-Informed Techno-Economic and Life Cycle Analysis of Critical Material Substitution in Amorphous and Nanocrystalline Soft Magnetic Alloys*
-* **M.Sc. in Physics**, Miami University, 2023 -- 2025
-  * Thesis title: *Phase Transitions and Magnetic Properties of Cu and Fe Doped Pentinary Heusler Alloys*
-* **B.Sc. (Honors) in Physics and Education**, Usmanu Danfodiyo University, 2013 -- 2017
-  * Thesis title: *Factors Influencing Students Choice of Physics in Senior Secondary Schools: Sokoto Metropolis as Case Area*
 
 Research Experience
 ======
