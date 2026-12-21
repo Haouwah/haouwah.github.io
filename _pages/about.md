@@ -1,31 +1,34 @@
 ---
 permalink: /
-title: "About Me"
+title: "Hauwa Adedo"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a Ph.D. student in Materials Science and Engineering at the **University of Pittsburgh**, advised by Dr. Paul Ohodnicki. My research focuses on designing cost-effective, supply-chain-resilient amorphous and nanocrystalline soft magnetic alloys. 
+Hello 👋🏿 I'm a Ph.D. researcher in Materials Science and Engineering at the **University of Pittsburgh**, advised by Dr. Paul Ohodnicki. My work focuses on **designing sustainable, supply-chain-resilient soft magnetic alloys**—finding cost-effective alternatives to critical minerals like niobium (Nb) in nanocrystalline materials.
 
-By integrating first-principles calculations (DFT), machine learning interatomic potentials (MLIP), CALPHAD thermodynamic modeling, and Monte Carlo techno-economic and life cycle analyses, my work aims to identify sustainable substitutes for critical materials like niobium (Nb) in FINEMET-type alloys.
+To do this without relying purely on trial-and-error in the lab, I combine **first-principles physics (DFT & MLIP)**, **CALPHAD thermodynamic modeling**, and **Monte Carlo techno-economic & life cycle analyses** alongside experimental synthesis and magnetic characterization.
 
-Education & Background
-======
-* **Ph.D. in Materials Science and Engineering** (In Progress) — University of Pittsburgh
-* **M.Sc. in Physics** (2025) — Miami University
-* **B.Sc. (Honors) in Physics and Education** (2017) — Usmanu Danfodiyo University, Sokoto
+## News
+* **2026:** Selected as a **Mascaro Circular Economy Fellow** at the University of Pittsburgh!
+* **2026:** Named an **APS Public Engagement Summer Scholar** and awarded the **APS Women Travel Grant**.
+* **2026:** Presenting an oral talk at **MS&T26** and posters at **APS** and the **Joint PSMA/AMPED Workshop**.
+* **2025:** Completed my M.Sc. in Physics at Miami University (winning the *Department Award for Outstanding Graduate Student Research*) and started my Ph.D. at Pitt.
 
-Prior to joining the University of Pittsburgh, I completed my Master's research at Miami University under Dr. Mahmud Khan, where I synthesized and characterized Cu- and Fe-doped pentinary Heusler alloys to study their magneto-structural phase transitions and magnetic properties.
+## Selected Publications
 
-Research Interests
-======
-* **Computational Materials Science:** Density Functional Theory (DFT), Ab Initio Molecular Dynamics (AIMD), Machine Learning Interatomic Potentials (CHGNet), and CALPHAD modeling.
-* **Experimental Metallurgy & Characterization:** Arc melting, quartz tube encapsulation, X-ray diffraction (XRD), scanning electron microscopy (SEM/BSE/EDX), vibrating sample magnetometry (VSM), and four-point probe resistivity measurements.
-* **Sustainability & Policy:** Supply chain risk quantification, techno-economic analysis (TEA), and life cycle assessment (LCA) of critical minerals.
+**Phase transitions and magnetic properties of Cu and Fe doped $\text{Ni}_{2}\text{Mn}_{0.55}\text{Cu}_{0.35}\text{Fe}_{0.10}\text{Ga}$ Heusler alloy**  
+H. Adedo, J. R. DeFeo, V. Yenugonda, S. Rahman, A. K. Pathak, and M. Khan · *AIP Advances*, 2025  
+* **What it does:** Explores how doping pentinary Heusler alloys with copper and iron tunes their structural phase transitions and magnetic behavior—key steps toward designing better functional magnetic materials.  
+[[Google Scholar](https://google.com)] · [[All Publications](/publications/)]
 
-Outreach & Leadership
-======
-Beyond the lab, I am passionate about expanding access to STEM education. I serve as an Education Associate with **STEM for Development**, organizing research skills training workshops for low-income students, and I am a 2026 **American Physical Society (APS) Public Engagement Summer Scholar** and **Mascaro Circular Economy Fellow**.
+## Community & Journey
+Before moving to the U.S. for graduate school, I earned my B.Sc. (Honors) in Physics and Education at **Usmanu Danfodiyo University, Sokoto**, and worked across teaching and banking in Nigeria before returning to physics research at **Miami University**. 
+
+Since 2023, I have served as an Education Associate with **STEM for Development**, running research skills training workshops to help low-income students break into STEM fields.
+
+Feel free to reach out via [email](mailto:hauwa.adedo@outlook.com) or connect on [LinkedIn](https://linkedin.com) if you'd like to chat about magnetic materials, critical minerals, or graduate school!
+
 
