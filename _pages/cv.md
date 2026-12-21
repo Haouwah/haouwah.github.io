@@ -60,7 +60,12 @@ Skills
 
 Publications
 ======
-* H. Adedo, J. R. DeFeo, V. Yenugonda, S. Rahman, A. K. Pathak, and M. Khan, "Phase transitions and magnetic properties of cu and fe doped $\text{Ni}_{2}\text{Mn}_{0.55}\text{Cu}_{0.35}\text{Fe}_{0.10}\text{Ga}$ heusler alloy," *AIP Advances*, vol. 15, no. 3, 2025.
+{% if site.author.googlescholar %}
+  <p>You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</p>
+{% endif %}
+  <ul>{% for post in site.publications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}</ul>
 
 Talks & Conference Presentations
 ======
