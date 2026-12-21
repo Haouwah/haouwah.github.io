@@ -21,13 +21,14 @@ repository               : "haouwah/haouwah.github.io"
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
+
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Haouwah"
+  name             : "Hauwa Adedo"
   pronouns         : # example: "she/her"  
-  bio              : "Virtual discription of everything I thing I know"
-  location         : "Earth"
+  bio              : "Virtual description of everything I think I know"
+  location         : "Pittsburgh, PA"
   employer         : "University of Pittsburgh"
   uri              : # URL
   email            : "hauwa.adedo@outlook.com" 
@@ -45,7 +46,6 @@ author:
   researchgate     : # URL
   scopus           : # URL
   zotero           : "https://www.zotero.org/haouwah/library"
-
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "hauwa adedo"
+  linkedin         : "hauwa-adedo"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -81,6 +81,7 @@ author:
   xing             : # Username
   youtube          : # Username
   zhihu            : # Username
+
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
