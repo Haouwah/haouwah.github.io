@@ -32,4 +32,4 @@ author_profile: true
   *Poster Presenter* · The 2024 Graduate Research Forum, Miami University, Oxford, OH
 
 
-This is a description of your talk, which is a markdown file that can be all markdown-ified like any other post. Yay markdown!
+
