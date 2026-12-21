@@ -11,11 +11,11 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Materials Science and Engineering, University of Pittsburgh, 2030 (expected)
+* M.S. in Physics, Miami University, 2025
+* B.S.(Honors) in Physics and Education, Usmanu Danfodiyo University, 2017
 
-Work experience
+Research experience
 ======
 * Spring 2024: Academic Pages Collaborator
   * GitHub University
@@ -31,6 +31,23 @@ Work experience
   * GitHub University
   * Duties included: Tagging issues
   * Supervisor: Professor Git
+
+Work experience
+======
+* 2020 -- 2023: Personal Banker
+  * Stanbic IBTC Bank
+  * Duties includes: Sales and customer experience services, salesforce
+  * Supervisor: CHNW
+
+* Winter 2020: HR and Admin Manager
+  * Microvis Microfinance Bank
+  * Duties included: Merging staff requests
+  * Supervisor: CEO
+
+* 2019 -- 2020: Sales Representative
+  * Partner Mobiles
+  * Duties included: Sales
+  * Supervisor: Mr. Emma
   
 Skills
 ======
