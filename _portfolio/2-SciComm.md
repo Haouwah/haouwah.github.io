@@ -1,6 +1,6 @@
 ---
 title: "Communicating my research unfiltered"
-excerpt: "Short documentaries breaking down my materials science research.<br/><img src='https://youtube.com' alt='Video thumbnail'>"
+excerpt: "Short documentaries breaking down my materials science research.<br/><img src="https://ytimg.com" alt="Fe-Based BMGs video thumbnail" style="max-width: 320px; border-radius: 6px; margin-top: 8px;">"
 collection: portfolio
 share: false
 ---
