@@ -2,6 +2,7 @@
 title: "Communicating my research unfiltered"
 excerpt: "Short documentaries breaking down my materials science research.<br/><img src='https://youtube.com' alt='Video thumbnail'>"
 collection: portfolio
+share: false
 ---
 
 ## 1. Fe-Based Bulk Metallic Glasses (GFA & Soft Magnetic Properties)
