@@ -1,6 +1,6 @@
 ---
 title: "Communicating my research unfiltered"
-excerpt: "Short documentaries breaking down my materials science research.<br/><img src='https://ytimg.com' alt='Video thumbnail'>"
+excerpt: "Short documentaries breaking down my materials science research.<br/><img src='https://img.youtube.com/vi/xwgXhAX_32c/hqdefault.jpg' alt='Video thumbnail'>"
 collection: portfolio
 share: false
 ---
@@ -42,10 +42,6 @@ share: false
 ---
 
 *Work in progress — more episodes coming soon!*
-
-
-
-
 
 
 
