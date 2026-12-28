@@ -19,7 +19,7 @@ share: false
 </div>
 
 * **Goal:** Exploring how to simultaneously improve both glass forming ability (GFA) and soft magnetic properties in Fe-based Bulk Metallic Glasses.
-* **Methods:** Performing Thermo-Calc guided iterative compositional refinement combined with sub-$T_g$ annealing, experimental DSC/XRD/VSM validation, and AC testing.
+* **Methods:** Performing Thermo-Calc guided iterative compositional refinement combined with T<sub>g</sub> annealing, experimental DSC/XRD/VSM validation, and AC testing.
 
 ---
 
