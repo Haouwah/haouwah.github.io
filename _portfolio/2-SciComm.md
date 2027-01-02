@@ -41,6 +41,25 @@ share: false
 
 ---
 
+## 3. Fundamental Statistics for Forging Magnets
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1em 0;">
+  <iframe 
+    src="https://youtu.be/KVECSK7jj44?si=n1PMJyn-eiFtpr4e"
+    title="Cost-supply risk alloy design framework documentary" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+* **Goal:** Bridging five core statistical pillars directly to physical soft magnetic alloy mechanisms.
+* **Methods:** log-ratio compositional data analysis, Random Anisotropy scaling, non-parametric ML surrogates, manifold dimensionality reduction, and multi-objective Pareto optimization.
+
+---
+
+
 *Work in progress — more episodes coming soon!*
 
 
