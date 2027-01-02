@@ -97,6 +97,7 @@ Awards, Fellowships & Certifications
 
 Service and Leadership
 ======
+* **2026 -- Present: Student Member**, Material Advantage.
 * **2023 -- Present: Education Associate**, STEM for Development — Conducting research skills training workshops for low-income students in STEM.
 * **2023 -- Present: Student Member**, Institute of Electrical and Electronics Engineers (IEEE).
 * **2023 -- Present: Student Member**, American Physical Society (APS).
