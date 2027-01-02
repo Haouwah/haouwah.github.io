@@ -59,6 +59,23 @@ share: false
 
 ---
 
+## 4. DIY AC Magnetic Characterization Testbed
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1em 0;">
+  <iframe 
+    src="https://youtu.be/AF5KG9uEWeo?si=1Vqd3X96yYk_2c0p"
+    title="Cost-supply risk alloy design framework documentary" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+* **Goal:** Breakdown of building a home DIY AC magnetic characterization testbed for soft magnetic alloys. 
+* **Methods:** Covers hardware setup (dual power supply, passives, DC feedback vs AC coupling spikes, op-amp integrator circuit), core physics (Ampere's law for H, Faraday's law for B, core loss), and next steps for toroid winding and ribbon geometry calculations.
+
+---
 
 *Work in progress — more episodes coming soon!*
 
