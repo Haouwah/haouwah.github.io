@@ -45,8 +45,8 @@ share: false
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1em 0;">
   <iframe 
-    src="https://youtu.be/KVECSK7jj44?si=n1PMJyn-eiFtpr4e"
-    title="Cost-supply risk alloy design framework documentary" 
+    src="https://www.youtube.com/embed/KVECSK7jj44?si=eAd7cyh2zIxuFF2h"
+    title="Fundamental Statistics for Forging Magnets documentary" 
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
     referrerpolicy="strict-origin-when-cross-origin" 
@@ -63,8 +63,8 @@ share: false
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1em 0;">
   <iframe 
-    src="https://youtu.be/AF5KG9uEWeo?si=1Vqd3X96yYk_2c0p"
-    title="Cost-supply risk alloy design framework documentary" 
+    src="https://www.youtube.com/embed/AF5KG9uEWeo?si=1Vqd3X96yYk_2c0p"
+    title="DIY AC Magnetic Characterization Testbed documentary" 
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
     referrerpolicy="strict-origin-when-cross-origin" 
@@ -80,7 +80,6 @@ share: false
 *Work in progress — more episodes coming soon!*
 
 
-
-
+<iframe width="560" height="315" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
